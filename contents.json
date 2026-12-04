@@ -45,6 +45,21 @@
     "url": "/mc_server/png_map.html"
   },
   {
+    "title": "📁 一些小项目",
+    "type": "folder",
+    "url": "/programs/"
+  },
+  {
+    "title": "在Windows上的\"成就\"",
+    "type": "web",
+    "url": "/programs/MC_Adv_On_Win.html"
+  },
+  {
+    "title": "usn_sound",
+    "type": "web",
+    "url": "/programs/usb_sound.html"
+  },
+  {
     "title": "⚠️ 这个导航栏只会在主页出现",
     "type": "tips",
     "url": "/棍母/404.lmth"

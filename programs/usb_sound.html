@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>usb_sound_project</title>
+    <style>
+        :root {
+            --bg: #ffffff;
+            --fg: #24292f;
+            --muted: #57606a;
+            --border: #d0d7de;
+            --accent: #0969da;
+            --warning-bg: #fff8c5;
+            --warning-border: #bf8700;
+            --table-head: #f6f8fa;
+        }
+
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            padding: 2rem 1rem;
+            background: #f6f8fa;
+            color: var(--fg);
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans CJK SC", Helvetica, Arial, sans-serif;
+            font-size: 16px;
+            line-height: 1.75;
+        }
+
+        h1 {
+            margin: 2rem 0 1rem;
+            padding-bottom: .45rem;
+            font-size: 1.85rem;
+            line-height: 1.35;
+            border-bottom: 1px solid var(--border);
+        }
+
+        h1:first-of-type {
+            margin-top: 0;
+        }
+
+        h2 {
+            margin: 1.75rem 0 .75rem;
+            font-size: 1.35rem;
+            line-height: 1.4;
+        }
+
+        p {
+            margin: .6rem 0;
+        }
+
+        a {
+            color: var(--accent);
+            text-decoration: none;
+        }
+        a:hover {
+            text-decoration: underline;
+        }
+
+        ul {
+            margin: .5rem 0;
+            padding-left: 1.9rem;
+        }
+
+        li {
+            margin: .35rem 0;
+        }
+
+        del {
+            color: var(--muted);
+            text-decoration-color: var(--muted);
+        }
+
+        .is-warning {
+            margin: 1rem 0 1.25rem;
+            padding: .7rem 1rem;
+            background: var(--warning-bg);
+            border-left: 4px solid var(--warning-border);
+            border-radius: 4px;
+            color: #7d4e00;
+        }
+
+        .is-warning p {
+            margin: .25rem 0;
+        }
+
+        .screenshots {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 1rem;
+            align-items: flex-start;
+            margin: 1rem 0 1.5rem;
+        }
+
+        .screenshots img {
+            display: block;
+            max-width: 100%;
+            height: auto;
+            border: 1px solid var(--border);
+            border-radius: 6px;
+            background: #fafbfc;
+        }
+
+  /* 下载列表 */
+  .download-list {
+            margin: 1rem 0 1.5rem;
+            padding: 0;
+            list-style: none;
+        }
+
+        .download-list li {
+            display: flex;
+            align-items: center;
+            gap: .5rem;
+            margin: .45rem 0;
+            padding: .5rem .75rem;
+            background: #fafbfc;
+            border: 1px solid var(--border);
+            border-radius: 6px;
+        }
+
+        .download-list img {
+            width: 20px;
+            height: 20px;
+            flex: 0 0 auto;
+        }
+
+        .download-list a {
+            font-weight: 500;
+        }
+
+        footer {
+            margin-top: 2.5rem;
+            padding-top: 1rem;
+            border-top: 1px solid var(--border);
+            color: var(--muted);
+            font-size: .875rem;
+        }
+
+        @media (max-width: 600px) {
+            body {
+                padding: 0;
+                font-size: 15px;
+            }
+            article {
+                padding: 1.25rem 1rem;
+                border: none;
+                border-radius: 0;
+            }
+            .download-list li {
+                padding: .45rem .5rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <article>
+        <h1>介绍</h1>
+        <h2>适用场景</h2>
+        <ul>
+            <li>学校教室内的<strong>希沃或其他教学用电脑、一体机</strong>上使用；</li>
+            <li>一个正常运转的W<strong>indows10及更新的系统</strong>。<del>（Windows7没试过）</del></li>
+        </ul>
+        <h2>功能介绍</h2>
+        <p>启用功能后，插入U盘可以将Windows音量调至目标音量。</p>
+        <div class="is-warning">
+            <p><strong>此程序关闭窗口后会在后台运行，除非您点击了“退出”选项。</strong></p>
+        </div>
+        <p>以下是软件（v1.3）部分件截图：</p>
+        <div class="screenshots"> <img src="https://png.2btb.top/www/programs/usb_sound/main_window.png" alt="main_window.png" width="500" height="200"> <img src="https://png.2btb.top/www/programs/usb_sound/about_window.png" alt="about_window.png" width="300" height="150">
+        </div>
+        <h1>下载</h1>
+        <h2>EXE可执行程序（x64）</h2>
+        <ul class="download-list">
+            <li> <img src="https://png.2btb.top/www/programs/usb_sound/download.svg" alt="下载图标"> <a href="https://png.2btb.top/www/programs/usb_sound/exe/v1.3.1.exe" target="_blank" rel="noopener">v1.3.1.exe</a>
+            </li>
+            <li> <img src="https://png.2btb.top/www/programs/usb_sound/download.svg" alt="下载图标"> <a href="https://png.2btb.top/www/programs/usb_sound/exe/v1.3.exe" target="_blank" rel="noopener">v1.3.exe</a>
+            </li>
+            <li> <img src="https://png.2btb.top/www/programs/usb_sound/download.svg" alt="下载图标"> <a href="https://png.2btb.top/www/programs/usb_sound/exe/v1.2.exe" target="_blank" rel="noopener">v1.2.exe</a>
+            </li>
+            <li> <img src="https://png.2btb.top/www/programs/usb_sound/download.svg" alt="下载图标"> <a href="https://png.2btb.top/www/programs/usb_sound/exe/v1.1.exe" target="_blank" rel="noopener">v1.1.exe</a>
+            </li>
+            <li> <img src="https://png.2btb.top/www/programs/usb_sound/download.svg" alt="下载图标"> <a href="https://png.2btb.top/www/programs/usb_sound/exe/v1.0.exe" target="_blank" rel="noopener">v1.0.exe</a>
+            </li>
+        </ul>
+        <h1>注意</h1>
+        <p><strong>分享这个程序的时候要著名出处！<br>此程序有部分使用AI技术生成。</strong></p>
+        <footer>© 2btb.top · usb_sound_project</footer>
+    </article>
+</body>
+</html>
