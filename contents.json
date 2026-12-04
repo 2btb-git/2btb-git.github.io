@@ -30,6 +30,11 @@
     "url": "/mc_server/"
   },
   {
+    "title": "2BTB服务器状态",
+    "type": "web",
+    "url": "/mc_server/status.html"
+  },
+  {
     "title": "轨道交通线路",
     "type": "web",
     "url": "/mc_server/rail_way.html"
