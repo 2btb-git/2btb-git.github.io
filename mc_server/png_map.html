@@ -1,166 +1,158 @@
 <!DOCTYPE html>
 <html lang="zh-CN">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>把您的图片转换为地图画</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>把您的图片转换为地图画</title>
+    <meta name="description" content="">
+    <meta name="published" content="1">
+    <meta name="date" content="2026-08-26T15:06:35.364Z">
+    <meta name="date-created" content="2025-10-26T08:22:01.722Z">
+    <meta name="editor" content="markdown">
+    <style>
+        :root {
+            --bg: #ffffff;
+            --fg: #24292f;
+            --muted: #57606a;
+            --border: #d0d7de;
+            --accent: #0969da;
+            --info-bg: #ddf4ff;
+            --info-border: #0969da;
+            --table-head: #f6f8fa;
+        }
+        footer {
+            margin-top: 2.5rem;
+            padding-top: 1rem;
+            border-top: 1px solid var(--border);
+            color: var(--muted);
+            font-size: .875rem;
+        }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+            line-height: 1.7;
+            color: #2c3e50;
+            max-width: 860px;
+            margin: 0 auto;
+            padding: 2rem 1.25rem 4rem;
+            background: #fff;
+        }
 
-<meta name="description" content="">
-<meta name="published" content="1">
-<meta name="date" content="2026-08-26T15:06:35.364Z">
-<meta name="date-created" content="2025-10-26T08:22:01.722Z">
-<meta name="editor" content="markdown">
+        h1, h2 {
+            line-height: 1.3;
+        }
 
-<style>
-  body {
-    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC",
-                 "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
-    line-height: 1.7;
-    color: #2c3e50;
-    max-width: 860px;
-    margin: 0 auto;
-    padding: 2rem 1.25rem 4rem;
-    background: #fff;
-  }
+        h1 {
+            border-bottom: 2px solid #eaecef;
+            padding-bottom: .3em;
+            margin-top: 2.5em;
+        }
 
-  h1, h2 {
-    line-height: 1.3;
-  }
+        h1:first-child {
+            margin-top: 0;
+        }
 
-  h1 {
-    border-bottom: 2px solid #eaecef;
-    padding-bottom: .3em;
-    margin-top: 2.5em;
-  }
+        h2 {
+            border-bottom: 1px solid #eaecef;
+            padding-bottom: .3em;
+            margin-top: 2em;
+        }
 
-  h1:first-child {
-    margin-top: 0;
-  }
+        code {
+            background: rgba(27, 31, 35, .06);
+            padding: .2em .4em;
+            border-radius: 4px;
+            font-family: SFMono-Regular, Consolas, "Liberation Mono", Menlo, monospace;
+            font-size: .9em;
+        }
 
-  h2 {
-    border-bottom: 1px solid #eaecef;
-    padding-bottom: .3em;
-    margin-top: 2em;
-  }
+        ul {
+            padding-left: 1.4em;
+        }
 
-  code {
-    background: rgba(27, 31, 35, .06);
-    padding: .2em .4em;
-    border-radius: 4px;
-    font-family: SFMono-Regular, Consolas, "Liberation Mono", Menlo, monospace;
-    font-size: .9em;
-  }
+        li {
+            margin: .25em 0;
+        }
 
-  ul {
-    padding-left: 1.4em;
-  }
+        a {
+            color: #1e6bd6;
+            text-decoration: none;
+        }
 
-  li {
-    margin: .25em 0;
-  }
+        a:hover {
+            text-decoration: underline;
+        }
 
-  a {
-    color: #1e6bd6;
-    text-decoration: none;
-  }
+        img {
+            max-width: 100%;
+            height: auto;
+            vertical-align: middle;
+        }
 
-  a:hover {
-    text-decoration: underline;
-  }
+        blockquote {
+            margin: 1.2em 0;
+            padding: .8em 1.1em;
+            border-left: 4px solid #dfe2e5;
+            background: #f6f8fa;
+            color: #444;
+        }
 
-  img {
-    max-width: 100%;
-    height: auto;
-    vertical-align: middle;
-  }
+        blockquote > :first-child {
+            margin-top: 0;
+        }
 
-  blockquote {
-    margin: 1.2em 0;
-    padding: .8em 1.1em;
-    border-left: 4px solid #dfe2e5;
-    background: #f6f8fa;
-    color: #444;
-  }
+        blockquote > :last-child {
+            margin-bottom: 0;
+        }
 
-  blockquote > :first-child {
-    margin-top: 0;
-  }
+        blockquote.is-info {
+            border-left-color: #1e6bd6;
+            background: #eef4fd;
+            color: #143d7a;
+        }
 
-  blockquote > :last-child {
-    margin-bottom: 0;
-  }
+        blockquote.is-warning {
+            border-left-color: #f0a020;
+            background: #fff8e8;
+            color: #7a4a00;
+        }
 
-  blockquote.is-info {
-    border-left-color: #1e6bd6;
-    background: #eef4fd;
-    color: #143d7a;
-  }
+        del {
+            opacity: .75;
+        }
 
-  blockquote.is-warning {
-    border-left-color: #f0a020;
-    background: #fff8e8;
-    color: #7a4a00;
-  }
-
-  del {
-    opacity: .75;
-  }
-
-  em {
-    color: #555;
-  }
-</style>
+        em {
+            color: #555;
+        }
+    </style>
 </head>
 <body>
-
-<h1>把图片转换成地图画</h1>
-
-<h2>第一步</h2>
-<p>
-  把您的图片拉伸至1:1的比例，图像大小我们推荐的是128*128，256*256，512*512。<br>
-  然后在服务器中，将创建一个正常地图，然后记录下地图的编号，不同大小的图片需要不同数量的图片。<br>
-  如：128*128仅需要一个地图；256*256需要四个地图；512*512需要十六个地图。
-</p>
-
-<h2>第二步</h2>
-<p>向我们的邮箱发送邮件，邮件包含：</p>
-<ul>
-  <li>正常地图的编号（注意使用逗号或者啥区分开，如果只有一个就不区分；请注意按顺序排列）</li>
-  <li>您的图片（以附件的形式）</li>
-</ul>
-
-<blockquote class="is-info">
-  <p>
-    如图：<img src="https://png.2btb.top/www/mc_server/png_map/map_example.png" alt="map_example.png">。地图的编号为“#3”，则您需要将“#3”或“3号地图”等表示地图编号的语句写在邮件内。
-  </p>
-</blockquote>
-
-<blockquote class="is-info">
-  <p>如果您的图片不符合以上的要求，我们会回信您，请注意您的垃圾邮件箱。</p>
-</blockquote>
-
-<blockquote class="is-info">
-  <p>
-    若您的图片不能被至少128*128的正方形整除，我们会回信您是否帮助您拉伸或者您重新换一张；若在一周之内没有回信，我们将会忽视您的请求。<del>除非你再发一次。</del>
-  </p>
-</blockquote>
-
-<blockquote class="is-warning">
-  <p>
-    若您的照片涉及到<strong>政治、敏感信息、黄色内容、侮辱他人等</strong>不合规照片。我们将<strong>拒绝</strong>制作地图画，并回信警告。
-  </p>
-</blockquote>
-
-<h2>第三步</h2>
-<p>
-  等待管理员的回信，这可能需要等到周末或法定节假日才可能会回信您甚至更久。<br>
-  （经测试无论是谁的邮件到会进入到垃圾邮件箱，并在30天后自动删除）<br>
-  如果我们替换好了我们会回信您，请注意您的垃圾邮件箱。<br>
-  地图的顺序可能在游戏中不正确，请您自己在游戏展出时排序。
-</p>
-
-<h2>第四步</h2>
-<p>结束</p>
-
+    <article>
+        <h1>把图片转换成地图画</h1>
+        <h2>第一步</h2>
+        <p> 把您的图片拉伸至1:1的比例，图像大小我们推荐的是128*128，256*256，512*512。<br> 然后在服务器中，将创建一个正常地图，然后记录下地图的编号，不同大小的图片需要不同数量的图片。<br> 如：128*128仅需要一个地图；256*256需要四个地图；512*512需要十六个地图。 </p>
+        <h2>第二步</h2>
+        <p>向我们的邮箱发送邮件，邮件包含：</p>
+        <ul>
+            <li>正常地图的编号（注意使用逗号或者啥区分开，如果只有一个就不区分；请注意按顺序排列）</li>
+            <li>您的图片（以附件的形式）</li>
+        </ul>
+        <blockquote class="is-info">
+            <p> 如图：<img src="https://png.2btb.top/www/mc_server/png_map/map_example.png" alt="map_example.png">。地图的编号为“#3”，则您需要将“#3”或“3号地图”等表示地图编号的语句写在邮件内。 </p>
+        </blockquote>
+        <blockquote class="is-info">
+            <p>如果您的图片不符合以上的要求，我们会回信您，请注意您的垃圾邮件箱。</p>
+        </blockquote>
+        <blockquote class="is-info">
+            <p> 若您的图片不能被至少128*128的正方形整除，我们会回信您是否帮助您拉伸或者您重新换一张；若在一周之内没有回信，我们将会忽视您的请求。<del>除非你再发一次。</del> </p>
+        </blockquote>
+        <blockquote class="is-warning">
+            <p> 若您的照片涉及到<strong>政治、敏感信息、黄色内容、侮辱他人等</strong>不合规照片。我们将<strong>拒绝</strong>制作地图画，并回信警告。 </p>
+        </blockquote>
+        <h2>第三步</h2>
+        <p> 等待管理员的回信，这可能需要等到周末或法定节假日才可能会回信您甚至更久。<br> （经测试无论是谁的邮件到会进入到垃圾邮件箱，并在30天后自动删除）<br> 如果我们替换好了我们会回信您，请注意您的垃圾邮件箱。<br> 地图的顺序可能在游戏中不正确，请您自己在游戏展出时排序。 </p>
+        <h2>第四步</h2>
+        <p>结束</p>
+        <footer>© 2btb.top · 把您的图片转换为地图画</footer>
+    </article>
 </body>
 </html>

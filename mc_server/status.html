@@ -1,13 +1,33 @@
 <!DOCTYPE html>
 <html lang="zh-CN">
 <head>
+<style>
+  :root {
+    --bg: #ffffff;
+    --fg: #24292f;
+    --muted: #57606a;
+    --border: #d0d7de;
+    --accent: #0969da;
+    --info-bg: #ddf4ff;
+    --info-border: #0969da;
+    --table-head: #f6f8fa;
+  }
+  footer {
+    margin-top: 2.5rem;
+    padding-top: 1rem;
+    border-top: 1px solid var(--border);
+    color: var(--muted);
+    font-size: .875rem;
+  }
+</style>
     <meta charset="UTF-8">
     <title>2BTB服务器状态</title>
 </head>
 <body>
-    <p>2BTB服务器目前状态（以mc2.2btb.top为例）：</p>
-    <hr>
-    <iframe id="mc-status-Mc-2btb-top-" frameborder="0" width="1000" height="360" style="max-width:100%;" scrolling="no" src="https://motd.minebbs.com/iframe?ip=mc2.2btb.top&dark=true"></iframe>
-    <hr>
-    <small>此组件由 <a href="https://motd.minebbs.com">motd.minebbs.com</a> 提供</small>
+    <article>
+        <p>2BTB服务器目前状态（以mc2.2btb.top为例）：</p>
+        <hr> <iframe id="mc-status-Mc-2btb-top-" frameborder="0" width="1000" height="360" style="max-width:100%;" scrolling="no" src="https://motd.minebbs.com/iframe?ip=mc2.2btb.top&dark=true"></iframe>
+        <hr> <small>此组件由 <a href="https://motd.minebbs.com">motd.minebbs.com</a> 提供</small>
+          <footer>© 2btb.top · 2BTB服务器状态</footer>
+    </article>
 </body>
