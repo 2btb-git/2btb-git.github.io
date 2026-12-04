@@ -40,6 +40,11 @@
     "url": "/mc_server/rail_way.html"
   },
   {
+    "title": "把您的图片转换为地图画",
+    "type": "web",
+    "url": "/mc_server/png_map.html"
+  },
+  {
     "title": "⚠️ 这个导航栏只会在主页出现",
     "type": "tips",
     "url": "/棍母/404.lmth"
