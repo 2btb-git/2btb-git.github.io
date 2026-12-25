@@ -1,5 +1,5 @@
 # Introduce
-This is a repo for 2BTB minecraft server's second website.
+This is the repo for 2BTB minecraft server's website.
 
 # Contect us 
 + Email: admin@2btb.top
